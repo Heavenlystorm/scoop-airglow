@@ -1,10 +1,15 @@
 {
-  "version": "1.21.2",
+  "version": "2.5.1",
   "description": "RGB lighting, fan curves and sensors for Windows PCs, in one app.",
-  "homepage": "https://airglowrgb.com",
+  "homepage": "https://airglowrgb.com/",
   "license": "MIT",
-  "url": "https://github.com/Heavenlystorm/airglow/releases/download/v1.21.2/Airglow-stable-Portable.zip",
-  "hash": "71b0f5da279f7c9364af566abdba853e2d42e496bcd64456deb6bfc00e3bb533",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/Heavenlystorm/airglow/releases/download/v2.5.1/Airglow-2.5.1-windows-x64-portable.zip",
+      "hash": "cdada433564a702238ed3f3e6820f13a677699818ff9efa23f29a3031d99d430"
+    }
+  },
+  "bin": "Airglow.exe",
   "shortcuts": [
     [
       "Airglow.exe",
@@ -15,6 +20,13 @@
     "github": "https://github.com/Heavenlystorm/airglow"
   },
   "autoupdate": {
-    "url": "https://github.com/Heavenlystorm/airglow/releases/download/v$version/Airglow-stable-Portable.zip"
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/Heavenlystorm/airglow/releases/download/v$version/Airglow-$version-windows-x64-portable.zip",
+        "hash": {
+          "url": "$baseurl/SHA256SUMS.txt"
+        }
+      }
+    }
   }
 }
